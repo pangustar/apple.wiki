@@ -1,1 +1,1 @@
-1.
+![Step 1](images/pangu-ringtone-maker/step1.jpg)1.
