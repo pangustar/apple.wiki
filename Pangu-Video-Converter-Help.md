@@ -1,1 +1,2 @@
-Step 1: 
+1. You can open an video file by click the button Open ...
+1. 
