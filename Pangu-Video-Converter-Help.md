@@ -8,8 +8,10 @@
 1. Using ![profile](images/pangu-video-converter/profile.png) to select the profile to convert special device
 1. Change video setting   
 ![profile](images/pangu-video-converter/video-profile.png)
-1. Change audio setting ![profile](images/pangu-video-converter/audio-profile.jpg)
-1. Change meta setting ![profile](images/pangu-video-converter/meta-profile.png)
+1. Change audio setting   
+![profile](images/pangu-video-converter/audio-profile.jpg)
+1. Change meta setting   
+![profile](images/pangu-video-converter/meta-profile.png)
 
 ## The converting window help
 ![Converting window](images/pangu-video-converter/converting.jpg)
